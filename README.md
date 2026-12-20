@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:7B2FF7,100:FF2E97&height=230&section=header&text=Satyjit&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20AI%20Builder&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B0764,50:7E22CE,100:C084FC&height=230&section=header&text=Satyjit&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20AI%20Builder&descSize=20&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
 
 <a href="https://github.com/Satyjit-7x">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&width=700&lines=Building+full-stack+apps+that+solve+real+problems;Spring+Boot+%7C+Node.js+%7C+ASP.NET+Core+%7C+Flask;Exploring+LLMs+%2B+RAG+%2B+AI+integrations;Writing+clean%2C+maintainable+code+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=C4B5FD&center=true&vCenter=true&width=700&lines=Building+full-stack+apps+that+solve+real+problems;Spring+Boot+%7C+Node.js+%7C+ASP.NET+Core+%7C+Flask;Exploring+LLMs+%2B+RAG+%2B+AI+integrations;Writing+clean%2C+maintainable+code+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 </div>
@@ -12,16 +12,22 @@
 
 ## 👨‍💻 About Me
 
-```js
-const satyjit = {
-  role: "Software Engineering Student",
-  focus: ["Full-Stack Development", "Backend Engineering", "AI-Powered Apps"],
-  currentlyExploring: ["LLM applications", "RAG pipelines", "AI integrations"],
-  strengthening: ["Data Structures & Algorithms", "System Design", "CS Fundamentals"],
-  philosophy: "Write maintainable code. Build things that solve real problems.",
-  openTo: ["Collaboration", "Internships", "Meaningful projects"],
-};
-```
+Software Engineering student who enjoys turning ideas into practical, well-structured software. I build full-stack applications, design backend systems, and explore how AI can make products smarter and more useful.
+
+- 🎯 **Focus:** Full-Stack Development, Backend Engineering, AI-Powered Applications
+- 🧱 **Approach:** Maintainable code, clean architecture, projects that solve real problems
+- 🤝 **Open to:** Collaboration, internships and meaningful projects
+
+---
+
+## 📈 Currently Upskilling
+
+| Area | What I'm working on |
+|:--|:--|
+| 🤖 **AI Engineering** | LLM applications, Retrieval-Augmented Generation (RAG) and AI integrations |
+| ⚙️ **Backend Engineering** | Building scalable REST APIs with Spring Boot, Node.js and ASP.NET Core |
+| 🧠 **Problem Solving** | Data Structures & Algorithms and core computer science fundamentals |
+| 🛠️ **Engineering Practices** | Writing clean, maintainable code and working effectively with Git and GitHub |
 
 ---
 
@@ -52,9 +58,9 @@ const satyjit = {
 **AI & Intelligent Applications**
 
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-7B2FF7?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF2E97?style=for-the-badge)
-![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-0891B2?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-7E22CE?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-A855F7?style=for-the-badge)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-6D28D9?style=for-the-badge)
 
 </div>
 
@@ -140,12 +146,12 @@ Authentication plus multiple conversation modes with live updates.
 
 <div align="center">
 
-![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-0D1117?style=for-the-badge&labelColor=0D1117&color=00F5FF)
-![OOP](https://img.shields.io/badge/Object--Oriented_Programming-0D1117?style=for-the-badge&labelColor=0D1117&color=7B2FF7)
-![DBMS](https://img.shields.io/badge/Database_Management-0D1117?style=for-the-badge&labelColor=0D1117&color=FF2E97)
-![OS](https://img.shields.io/badge/Operating_Systems-0D1117?style=for-the-badge&labelColor=0D1117&color=00F5FF)
-![CN](https://img.shields.io/badge/Computer_Networks-0D1117?style=for-the-badge&labelColor=0D1117&color=7B2FF7)
-![SE](https://img.shields.io/badge/Software_Engineering-0D1117?style=for-the-badge&labelColor=0D1117&color=FF2E97)
+![DSA](https://img.shields.io/badge/Data_Structures_&_Algorithms-0F0A1F?style=for-the-badge&labelColor=0F0A1F&color=A855F7)
+![OOP](https://img.shields.io/badge/Object--Oriented_Programming-0F0A1F?style=for-the-badge&labelColor=0F0A1F&color=7E22CE)
+![DBMS](https://img.shields.io/badge/Database_Management-0F0A1F?style=for-the-badge&labelColor=0F0A1F&color=C084FC)
+![OS](https://img.shields.io/badge/Operating_Systems-0F0A1F?style=for-the-badge&labelColor=0F0A1F&color=A855F7)
+![CN](https://img.shields.io/badge/Computer_Networks-0F0A1F?style=for-the-badge&labelColor=0F0A1F&color=7E22CE)
+![SE](https://img.shields.io/badge/Software_Engineering-0F0A1F?style=for-the-badge&labelColor=0F0A1F&color=C084FC)
 
 </div>
 
@@ -155,12 +161,12 @@ Authentication plus multiple conversation modes with live updates.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Satyjit-7x&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=FF2E97&text_color=C9D1D9&ring_color=7B2FF7&rank_icon=github" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satyjit-7x&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9" height="170" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=Satyjit-7x&show_icons=true&hide_border=true&bg_color=0F0A1F&title_color=C4B5FD&icon_color=A855F7&text_color=E9D5FF&ring_color=A855F7&rank_icon=github" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Satyjit-7x&layout=compact&hide_border=true&bg_color=0F0A1F&title_color=C4B5FD&text_color=E9D5FF" height="170" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=Satyjit-7x&hide_border=true&background=0D1117&ring=FF2E97&fire=FF2E97&currStreakLabel=00F5FF&sideLabels=7B2FF7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C9D1D9" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=Satyjit-7x&hide_border=true&background=0F0A1F&ring=A855F7&fire=C084FC&currStreakLabel=C4B5FD&sideLabels=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=E9D5FF" alt="GitHub streak" />
 
-<img src="https://ghchart.rshah.org/00F5FF/Satyjit-7x" width="100%" alt="Contribution calendar" />
+<img src="https://ghchart.rshah.org/A855F7/Satyjit-7x" width="100%" alt="Contribution calendar" />
 
 </div>
 
@@ -172,12 +178,12 @@ I love learning from other developers, collaborating on meaningful projects, and
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-@Satyjit--7x-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=0D1117&color=7B2FF7)](https://github.com/Satyjit-7x)
+[![GitHub](https://img.shields.io/badge/GitHub-@Satyjit--7x-0F0A1F?style=for-the-badge&logo=github&logoColor=C4B5FD&labelColor=0F0A1F&color=7E22CE)](https://github.com/Satyjit-7x)
 
 <br/>
 
 *Always learning. Always building. Always improving.* 🚀
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E97,50:7B2FF7,100:00F5FF&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:7E22CE,100:3B0764&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
